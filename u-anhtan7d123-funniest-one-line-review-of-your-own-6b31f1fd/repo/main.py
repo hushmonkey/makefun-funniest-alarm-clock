@@ -1,0 +1,2 @@
+with open('/output/entry.txt', 'w', encoding='utf-8') as f:
+    f.write('As a TI student at Universitas Aisyiyah Yogyakarta, 2026 was just me debugging my life while my code kept throwing OutOfMemory errors on my future')
